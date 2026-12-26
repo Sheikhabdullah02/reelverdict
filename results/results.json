@@ -1,0 +1,53 @@
+{
+  "TF-IDF + logistic regression": {
+    "accuracy": 0.89364,
+    "precision": 0.8896808426387899,
+    "recall": 0.89872,
+    "f1": 0.8941775779042465,
+    "training_seconds": 19,
+    "confusion_matrix": [
+      [
+        11107,
+        1393
+      ],
+      [
+        1266,
+        11234
+      ]
+    ]
+  },
+  "CNN": {
+    "accuracy": 0.87724,
+    "precision": 0.876547153238042,
+    "recall": 0.87816,
+    "f1": 0.8773528353914398,
+    "training_seconds": 56,
+    "confusion_matrix": [
+      [
+        10954,
+        1546
+      ],
+      [
+        1523,
+        10977
+      ]
+    ]
+  },
+  "LSTM": {
+    "accuracy": 0.8466,
+    "precision": 0.8234415826801045,
+    "recall": 0.8824,
+    "f1": 0.8519019115659394,
+    "training_seconds": 111,
+    "confusion_matrix": [
+      [
+        10135,
+        2365
+      ],
+      [
+        1470,
+        11030
+      ]
+    ]
+  }
+}

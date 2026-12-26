@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1,training_seconds
+TF-IDF + logistic regression,0.8936,0.8897,0.8987,0.8942,19.0
+CNN,0.8772,0.8765,0.8782,0.8774,56.0
+LSTM,0.8466,0.8234,0.8824,0.8519,111.0
