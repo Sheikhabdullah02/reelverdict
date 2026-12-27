@@ -1,4 +1,4 @@
-# Reelverdict
+# Reelverdict: sentiment analysis of IMDB reviews
 
 Is a film review positive or negative? Three models learned from 25,000 IMDB reviews and were tested on 25,000 others. The simplest one won.
 
