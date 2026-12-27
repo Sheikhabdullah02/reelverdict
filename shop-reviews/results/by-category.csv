@@ -1,0 +1,4 @@
+category,reviews,average_tone,share_positive_words,share_negative_words,average_stars,correlation
+Gift cards,150940,0.6215,0.8674,0.0612,4.5545,0.4718
+Magazines,70921,0.5666,0.8216,0.1122,4.0372,0.6024
+Music,128715,0.6669,0.8785,0.0695,4.5359,0.4731

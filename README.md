@@ -12,6 +12,10 @@ Is a film review positive or negative? Three models learned from 25,000 IMDB rev
 
 Certain words give a review away, so counting them works well. The neural networks also saw only the first 256 words of each review, while the simple model saw all of it. That gives the simple model an advantage, as many reviews save the verdict for the end.
 
+## Also here
+
+[**Shop reviews**](shop-reviews/): do words and stars agree in 350,576 real Amazon reviews? 41% of one-star reviews still use mostly positive words.
+
 ## Run it
 
 ```bash
